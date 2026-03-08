@@ -1,0 +1,16 @@
+{
+  "name": "aws-flashcards",
+  "version": "1.0.0",
+  "description": "AWS Developer Associate Exam Flashcards",
+  "scripts": {
+    "dev": "shadow-cljs watch app",
+    "build": "shadow-cljs release app",
+    "server": "shadow-cljs server"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "shadow-cljs": "^2.28.10"
+  },
+  "devDependencies": {}
+}

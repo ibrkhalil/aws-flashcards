@@ -1,0 +1,29 @@
+# Shadow-cljs output
+.shadow-cljs/
+public/js/
+node_modules/
+
+# REPL
+.nrepl-port
+.cpcache/
+.rebel_readline_history
+
+# Compiled files
+*.class
+*.jar
+out/
+target/
+
+# MacOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
